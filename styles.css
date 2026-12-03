@@ -40,6 +40,8 @@ ul{
     padding: 20px;
     background-color: grey;
     margin-bottom: 16px;
+    width: 400px;
+    height: 200px;
 }
 .footer{
     background-color: #1F2937;
