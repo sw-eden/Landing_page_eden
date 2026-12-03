@@ -18,6 +18,8 @@ ul{
     display: flex;
     justify-content: space-between;
     background-color: #1F2937;
+    color: white;
+   
 }
 .right-header {
     display: flex;
@@ -100,4 +102,8 @@ padding: 30px;
 .part-two{
     display: flex;
     flex-direction: column;
+}
+.left-header{
+    color:#F9FAF8 ;
+    font-size: 24px;
 }
