@@ -36,6 +36,8 @@ ul{
     display: flex;
     align-items: center;
     justify-content: center;
+    padding: 20px;
+    background-color: grey;
 }
 .footer{
     background-color: #1F2937;
